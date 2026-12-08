@@ -2,6 +2,12 @@
 House Sales in King County, USA Dataset
 # 🏠 King County Residential Property Valuation (MIS 451)
 
+## 👥 Team Members & Contributions — Group: DataMinds
+
+1. Nguyễn Thị Ánh Tuyết - 2332300334
+2. Lữ Anh Thư - 2332300138
+3. Tăng Sở Hân - 2332300046
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Regression-orange?logo=scikitlearn&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
