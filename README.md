@@ -22,8 +22,8 @@ flowchart LR
 
 ## 👥 Team Members & Contributions — Group: DataMinds
 
-| No. | Full Name | Student ID | Role | Key Responsibilities |
-| :---: | :--- | :---: | :--- | :--- |
-| 1 | **[Nguyễn Thị Ánh Tuyết]** | `[2332300334]` | 
-| 2 | **[Lữ Anh Thư]** | `[2332300138]` | Data Engineer |
-| 3 | **[Tăng Sở Hân]** | `[2332300046]` | Data Analyst (EDA) | 
+| No.   | Full Name                  | Student ID     | 
+| :---: | :---                       | :---:          | 
+| 1     | **[Nguyễn Thị Ánh Tuyết]** | `[2332300334]` | 
+| 2     | **[Lữ Anh Thư]**           | `[2332300138]` | 
+| 3     | **[Tăng Sở Hân]**          | `[2332300046]` | 
