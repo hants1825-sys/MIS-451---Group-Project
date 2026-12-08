@@ -2,7 +2,7 @@
 House Sales in King County, USA Dataset
 🏡 King County House Price Prediction (Automated Valuation Model)
 > **Course:** MIS 451 – Data Mining / Predictive Analytics | **Task:** Supervised Regression  
-> **Best Model:** Random Forest Regressor ($R^2 = 0.8508$ | $\text{MAE} = \$73,489$ | $\text{RMSE} = \$150,270$)
+> **Best Model:** Random Forest Regressor ($R^2 = 0.8508$ | MAE = \$73,489$ | RMSE= \$150,270$)
 ---
 🚀 End-to-End Pipeline at a Glance
 ```text
