@@ -19,3 +19,11 @@ flowchart LR
     B --> C["3️⃣ 5-Fold CV Arena<br/>LR · DT · RF · MLP"]
     C --> D["4️⃣ Best Model: RF<br/>Test R² = 0.8508"]
     D --> E["5️⃣ Business Insights<br/>Pricing & Guardrails"]
+
+## 👥 Team Members & Contributions — Group: DataMinds
+
+| No. | Full Name | Student ID | Role | Key Responsibilities |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | **[Nguyễn Thị Ánh Tuyết]** | `[2332300334]` | 
+| 2 | **[Lữ Anh Thư]** | `[2332300138]` | Data Engineer |
+| 3 | **[Tăng Sở Hân]** | `[2332300046]` | Data Analyst (EDA) | 
