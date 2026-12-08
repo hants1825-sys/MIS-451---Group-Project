@@ -1,4 +1,4 @@
-# MIS-451---Group-Project
+# MIS-451-Group-Project
 House Sales in King County, USA Dataset
 # 🏠 King County Residential Property Valuation (MIS 451)
 
