@@ -20,8 +20,4 @@ flowchart LR
     C --> D["4️⃣ Best Model: RF<br/>Test R² = 0.8508"]
     D --> E["5️⃣ Business Insights<br/>Pricing & Guardrails"]
 
-## 👥 Team Members & Contributions — Group: DataMinds
 
-1. Nguyễn Thị Ánh Tuyết - 2332300334
-2. Lữ Anh Thư - 2332300138
-3. Tăng Sở Hân - 2332300046
